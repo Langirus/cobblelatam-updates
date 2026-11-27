@@ -1,7 +1,604 @@
 {
-  "files": [],
-  "published": false,
   "schema": 1,
+  "version": "1.0.1",
+  "compatibilityVersion": "1.0.1",
+  "files": [
+    {
+      "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+      "sha256": "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/08a63824a4d07fa9-accessories-fabric-1.1.0-beta.54-1.21.1.jar"
+    },
+    {
+      "path": "mods/alto-mando-puertas-fabric-1.21.1-0.9.3.jar",
+      "sha256": "518fcc0940eb848857bf3f86d7e11d6280cc92108de30eac02886c5758e4ab1b",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/4da7ab34778512d8-alto-mando-puertas-fabric-1.21.1-0.9.3.jar"
+    },
+    {
+      "path": "mods/architectury-13.0.11-fabric.jar",
+      "sha256": "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/b0f3a5fad36f9e6f-architectury-13.0.11-fabric.jar"
+    },
+    {
+      "path": "mods/armor_model_api-fabric-1.1.0+1.21.1.jar",
+      "sha256": "0939af304ff23018ce0f5088a83ebe3f2bdd37a428c64640890856fca14694cd",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/e55530fed373c80e-armor_model_api-fabric-1.1.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/AsyncParticles-21.1.4.11-1.21.1.jar",
+      "sha256": "4bc63a92412ec57dcd7cf551f5e69d75f8549d2a5eec01fd21717b45f2ecf02a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/78850ca4b02b044d-AsyncParticles-21.1.4.11-1.21.1.jar"
+    },
+    {
+      "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
+      "sha256": "e17aad84c690ac4e46300a4180b3ae4077ffa4f526dbc82d117afbbff4ee83e4",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/4aa3e3d4543d0a48-athena-fabric-1.21.1-4.0.6.jar"
+    },
+    {
+      "path": "mods/BadOptimizations-2.4.1-1.21.1.jar",
+      "sha256": "22e2467892d3706f43d1cf2aa637785bb8601c20b0098a82ab956e6a8fc4d2ba",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/fbc47f557909ae8b-BadOptimizations-2.4.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/balm-fabric-1.21.1-21.0.63.jar",
+      "sha256": "4c3604961b74e9cbc91efb1a93daa2f4e55354a46afc93cb74f0de543fd86391",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/420caa9309dc8197-balm-fabric-1.21.1-21.0.63.jar"
+    },
+    {
+      "path": "mods/BetterAnimationsCollection-v21.1.1-1.21.1-Fabric.jar",
+      "sha256": "91ae6d2445e8a83acf6c85e026b15debe7ffb8f73edf868fafdfffa9eec1af23",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/9c14e54d4b05f95a-BetterAnimationsCollection-v21.1.1-1.21.1-Fabric.jar"
+    },
+    {
+      "path": "mods/c2me-fabric-mc1.21.1-0.4.0-alpha.0.27.jar",
+      "sha256": "f0a488fa26a1d1c7668f644527c470941d41474da2d7d620620da13473509b84",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a168f345ca839214-c2me-fabric-mc1.21.1-0.4.0-alpha.0.27.jar"
+    },
+    {
+      "path": "mods/catchindicator-fabric-3.1.1.jar",
+      "sha256": "7a6f025a272d950846a782b2dbb9e24d76c37dbb4792b1adf0412c1d3bc0f335",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/95431c0c38badc0e-catchindicator-fabric-3.1.1.jar"
+    },
+    {
+      "path": "mods/chatsigninghider-fabric-1.21.1-1.0.5.jar",
+      "sha256": "337c7033466d21747df22dca819567032e37009632782d63a715ed93be192203",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/f67b1ba0162e555a-chatsigninghider-fabric-1.21.1-1.0.5.jar"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-fabric.jar",
+      "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/b757f42ee22e48e9-cloth-config-15.0.140-fabric.jar"
+    },
+    {
+      "path": "mods/cobbleboss-6.0.0-fabric.jar",
+      "sha256": "7320a428f70b7a1b69b9786890d364f9c65ccd5413804e857045654c3cc776ac",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/5f87191d5a2c6fb9-cobbleboss-6.0.0-fabric.jar"
+    },
+    {
+      "path": "mods/cobbledgacha-fabric-1.21.1-3.0.3.jar",
+      "sha256": "1eea99f3433331f667adac58af51401b9866cccaa30286dbd56031358f888838",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/dd5ac33bf2fd7e75-cobbledgacha-fabric-1.21.1-3.0.3.jar"
+    },
+    {
+      "path": "mods/CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
+      "sha256": "a007523e2dd8c6f47edc914d33d26ad0a860a0124038e1ec6303a593a919c1b4",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/40daeadd704a7fe5-CobbleDollars-fabric-2.0.0-Beta-6.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/CobbleFurnies-fabric-1.2.jar",
+      "sha256": "c1230a58ca2369b973bfade68a0ffcac86ffcbf9dd2a845999ed8c5348bfef93",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/107f9f77546aac5c-CobbleFurnies-fabric-1.2.jar"
+    },
+    {
+      "path": "mods/cobblemon-additions-4.3.0.jar",
+      "sha256": "333916c2d2a646937942e1b4fa9e7eaf0f7f546dc3dc0def90c90b2fff3632b3",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/24a4c251861c693f-cobblemon-additions-4.3.0.jar"
+    },
+    {
+      "path": "mods/Cobblemon-Auto-Battle-0.1.4.jar",
+      "sha256": "d7024723e9ebb11b4877ac15034c79b0c04a109a03dbc8558ea2eaca3498587b",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/cc6b11bf29228a0b-Cobblemon-Auto-Battle-0.1.4.jar"
+    },
+    {
+      "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
+      "sha256": "8c489add554a5c9c08a2bf0e19f619d0b4d5def928f1206f58fcbd6c067ef24f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/6eb02c558f6be4dd-cobblemon-battle-extras-fabric-1.13.47.jar"
+    },
+    {
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a4c169bd043cddcb-Cobblemon-fabric-1.8.4-1.21.1.jar"
+    },
+    {
+      "path": "mods/cobblemon-occupied-pokeballs-1.2.1.jar",
+      "sha256": "4466f445e59920595c94f3ae02864cc2bc7bcd572fb39b3793f59540ba077e8e",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/1b72ae2734fbe6b5-cobblemon-occupied-pokeballs-1.2.1.jar"
+    },
+    {
+      "path": "mods/Cobblemon_extra_move_animation-1.4.2.jar",
+      "sha256": "416fbdd3ae6ad706b3e4bbc3d0da70e7122b5a5e381b18a6128dc2a0d2176c94",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/b6f4f504fd3de2c2-Cobblemon_extra_move_animation-1.4.2.jar"
+    },
+    {
+      "path": "mods/cobblemon_quests-reloaded-[1.21.1]-fabric-2.0.2+1.8.jar",
+      "sha256": "8286cb7c130fdece153aab3d0dced6e5aae6b3553338cc926f52e10203888b6c",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/88bc472dda2f4743-cobblemon_quests-reloaded--1.21.1--fabric-2.0.2-1.8.jar"
+    },
+    {
+      "path": "mods/cobblemon_riding_tweaks-fabric-1.21.1-1.3.0.jar",
+      "sha256": "fab674b4ea3b85bcc2a22ec7643b55cdd287ec291f7b3ff542a1d7504e08f9b4",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/b0b26de9167ba1bd-cobblemon_riding_tweaks-fabric-1.21.1-1.3.0.jar"
+    },
+    {
+      "path": "mods/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
+      "sha256": "657e684836dc2aea6a947706a0b12eb94a99d07c1023099797d96ad12806577d",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/4e8860f072646b1c-cobblemonarmory-1.5.4-fabric-1.21.1.jar"
+    },
+    {
+      "path": "mods/CobblemonSizeVariationFabric-1.4.0+1.7.0.jar",
+      "sha256": "2bad8880081c07ad2fcb68cca6fb0904e6887fe7286ada759ec0023698ebb8d6",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a18725a2e23bb3ae-CobblemonSizeVariationFabric-1.4.0-1.7.0.jar"
+    },
+    {
+      "path": "mods/cobblenav-fabric-2.4.2.jar",
+      "sha256": "ed8bd66e590e4716b8ff327835a646214129ef477c9c526c57df3c04e0b266f9",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/5fad8a3ec45156a7-cobblenav-fabric-2.4.2.jar"
+    },
+    {
+      "path": "mods/cofres-cobblemon-fabric-1.21.1-0.1.9.jar",
+      "sha256": "ac9a34266007d6b6195c725c58f5daa704fc4ee9210c3a6479456a7ed5abfe07",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/5b71457929a54405-cofres-cobblemon-fabric-1.21.1-0.1.9.jar"
+    },
+    {
+      "path": "mods/coolrain-1.4.0-1.21.1.jar",
+      "sha256": "6f33ffa4bda06d7ebbd94917c3989020e73440e71880f179e282bbdcd9d3f21a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ea0abafd2cd3c8b6-coolrain-1.4.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/cullleaves-fabric-4.1.1+1.21.1.jar",
+      "sha256": "6d4f50a3f089c092f125da448a30e881fb3aa4e50144a3b33c84e8b88c293284",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/64b1966136d22f98-cullleaves-fabric-4.1.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/defaultoptions-fabric-1.21.1-21.1.7.jar",
+      "sha256": "8fff8fad699028a6578c61df3d1690d6fb5abbdc9a7c436e94cc9f51138be790",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/17bff50e5ea1fd9c-defaultoptions-fabric-1.21.1-21.1.7.jar"
+    },
+    {
+      "path": "mods/entity_model_features-3.3.12-1.21-fabric.jar",
+      "sha256": "d089852c2b554165568ac786047a45efdc0f1141c607eca03f9e7e7e66524022",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/94d3b3aeb6597af7-entity_model_features-3.3.12-1.21-fabric.jar"
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.7-1.21-fabric.jar",
+      "sha256": "c03bfc500223543f0b6759adb676fc48b1e7359b3f6ae0fe40ebe44b94278994",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/e8f839f8d92e4cab-entity_texture_features-7.2.7-1.21-fabric.jar"
+    },
+    {
+      "path": "mods/entityculling-fabric-1.10.5-mc1.21.1.jar",
+      "sha256": "cfb5491f5ed9609784cf3d6a926bef046ca80cb74c7856e6134335d7d0ce839e",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/f58ca221f8b6ad66-entityculling-fabric-1.10.5-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/fabric-api-0.116.18-1.21.1.jar",
+      "sha256": "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a1c9f7298e1fd37d-fabric-api-0.116.18-1.21.1.jar"
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "sha256": "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/aef0090c3ba7ac24-fabric-language-kotlin-1.14.2-kotlin.2.4.21.jar"
+    },
+    {
+      "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
+      "sha256": "67e2071d6c25e2638573e6ee91a146b77e38d77edddbb26f45006ab878ebca77",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/1bde901f3e002d55-fallingleaves-1.17.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/fancymenu_fabric_3.10.0_MC_1.21.1.jar",
+      "sha256": "300b466d08b91c4f5d103d61fb1dc7110fc9e5b16c5b87373fdc18b49515b764",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/73779d696923887e-fancymenu_fabric_3.10.0_MC_1.21.1.jar"
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/b3e8e9e1f9261be2-ferritecore-7.0.3-fabric.jar"
+    },
+    {
+      "path": "mods/fightorflight-fabric-0.11.2.jar",
+      "sha256": "f3a270a401567e7446a88f439fa6f819143237cb560b51cf070cdf56945fcada",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/4381be34fed7db44-fightorflight-fabric-0.11.2.jar"
+    },
+    {
+      "path": "mods/fireworkcapsules-fabric-2.2.0+1.21.1.jar",
+      "sha256": "28a2dca904f85b5a38b3775c96a972803f4de05abc0c2ee63622838f83cc7af7",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/3d122ac2f315c958-fireworkcapsules-fabric-2.2.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a3b46e6b9c897e66-ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+    },
+    {
+      "path": "mods/ftb-essentials-fabric-2101.1.10.jar",
+      "sha256": "9e85afd6a77ed7aaae770d6d3e019fcc753c0e286aa6328558b03bf0c66ca12e",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/c499f4296c9c7e2e-ftb-essentials-fabric-2101.1.10.jar"
+    },
+    {
+      "path": "mods/ftb-library-fabric-2101.1.39.jar",
+      "sha256": "a1ece2641cd76cd36c5ebaa6c2c5fe4ca5d2e42a2bc39a0b435fec2f8d27b893",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ecd0da51472d840b-ftb-library-fabric-2101.1.39.jar"
+    },
+    {
+      "path": "mods/ftb-quests-fabric-2101.1.38.jar",
+      "sha256": "c7066955a01c75725e351d6878a8a0d59e3150df0125d6f7b0ec8b02b491fe50",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/d79be2265e152c28-ftb-quests-fabric-2101.1.38.jar"
+    },
+    {
+      "path": "mods/ftb-teams-fabric-2101.1.12.jar",
+      "sha256": "1794b629211d0481ac8ae53ebfe1641bf7010e86d145addebe5b44ffc5d75ec9",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ced15e24efe277bc-ftb-teams-fabric-2101.1.12.jar"
+    },
+    {
+      "path": "mods/fwa+1.21.1-1.2.31.jar",
+      "sha256": "95781d8490b5ab1e39afde56abc8685e5b94a6c1179d23ce86f5bb5dd9f253df",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/8c1e2c3f0c251205-fwa-1.21.1-1.2.31.jar"
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+1.21.jar",
+      "sha256": "8183d6bf61e2b222bd628e0d3f6a01da50839244054e27ba4532e1768d709b8f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/19204e55b0c08a8c-fzzy_config-0.7.7-1.21.jar"
+    },
+    {
+      "path": "mods/geckolib-fabric-1.21.1-4.9.3.jar",
+      "sha256": "70186c70660e8de6c58f5b28625f71ae9e80eb0ad81b5d47b62fd5809bef2ee0",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/506aeb145190b171-geckolib-fabric-1.21.1-4.9.3.jar"
+    },
+    {
+      "path": "mods/golden-aura-1.36.3.jar",
+      "sha256": "7ac1d87ae067d6cb495f411488537aa5aa68915f484306921481d8069adff0a8",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/8fb8be52e3985e27-golden-aura-1.36.3.jar"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/1460911ed52cd6ed-ImmediatelyFast-Fabric-1.6.15-1.21.1.jar"
+    },
+    {
+      "path": "mods/indium-1.0.35+mc1.21.jar",
+      "sha256": "13bd78303315ca8f08ea19dfacce8566e152c56615e93a07c490965f390d4ed8",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/e249ae8cc27c8b4f-indium-1.0.35-mc1.21.jar"
+    },
+    {
+      "path": "mods/InventoryParticles-3.2.0+1.21.1+fabric.jar",
+      "sha256": "77e709a3d4fe0dafca4415f6ed6dda6ab607452f750142fa18cc413e65024d9a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/0eebb874e6243568-InventoryParticles-3.2.0-1.21.1-fabric.jar"
+    },
+    {
+      "path": "mods/iridium-0.1.0.jar",
+      "sha256": "79882e1c6e72e64de6b3bf799b0cac3c98c9e82940c76a1b0335ee2caa31a712",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/4b146b0860b3a129-iridium-0.1.0.jar"
+    },
+    {
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/09852b9570d6727e-iris-fabric-1.8.14-beta.1-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/jei-1.21.1-fabric-19.64.0.455.jar",
+      "sha256": "1bc14659d8cf0cd9de801f56947950521134b25eb37725ce3ea94797b9165745",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/0549a702a591d100-jei-1.21.1-fabric-19.64.0.455.jar"
+    },
+    {
+      "path": "mods/kantonpcs-fabric-1.0.7.jar",
+      "sha256": "2b936566b5c5b653493661e095535563d18c70ddd45e3ca0346623d78dbc0509",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/11c14352d08b6463-kantonpcs-fabric-1.0.7.jar"
+    },
+    {
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha256": "06e912f99d59bf81c0676f1db936150ad4443d5674f59b3c55604540ba620841",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/04f1c47cc1d7bbbe-konkrete_fabric_1.9.9_MC_1.21.jar"
+    },
+    {
+      "path": "mods/krypton-0.2.8.jar",
+      "sha256": "94f195819b24e5da64effdc9da15cdd84836cc75e8ff0fd098bab6bc2f49e3fe",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ee35ebc26dde5800-krypton-0.2.8.jar"
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
+      "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a0eb8d9f6549d657-lambdynamiclights-4.8.11-1.21.1.jar"
+    },
+    {
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a4e49dd72c67d1e2-lithium-fabric-0.15.4-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/maquina-pokemon-1.19.2.jar",
+      "sha256": "1f959a52e28dbdfb9421757c73156c81f5a967d4303924ab9e3e85e86f513453",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/862d24c11c7f92e6-maquina-pokemon-1.19.2.jar"
+    },
+    {
+      "path": "mods/mc2_interactivefoliage-2.2.1-fabric+1.21.1.jar",
+      "sha256": "9a2854c51906ac3da1030706f16c55c0309f598913f035ced1ab02179b99231f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/5f8644cec8124b0d-mc2_interactivefoliage-2.2.1-fabric-1.21.1.jar"
+    },
+    {
+      "path": "mods/mega_showdown-fabric-1.3.3+1.8.4+1.21.1-release.jar",
+      "sha256": "b1062efe2e5bc0261dabf9a39d1f0f9b88058042120eacc9f91ccea6cbe9d4da",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/5fb2723f379f2eb0-mega_showdown-fabric-1.3.3-1.8.4-1.21.1-release.jar"
+    },
+    {
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha256": "223ab859b9cc246d8d6e5cec5e734f97be3aac545de6cda7743750262428ed83",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ee0e7a31260460fd-melody_fabric_1.0.10_MC_1.21.jar"
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-fabric-0.7.1.jar",
+      "sha256": "46a524e3c5bd1bebfd886abfe8b8526e6edd011b123f267b91d892901972d19c",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/458cbf70edd65968-mezz_config-1.21.1-fabric-0.7.1.jar"
+    },
+    {
+      "path": "mods/midnightlib-fabric-1.10.0+1.21.1.jar",
+      "sha256": "1fce2e43c5deece2fd277663b01ff94ce0dc92f03041164bed1808996c13f2dd",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/0910c0f75fd911b8-midnightlib-fabric-1.10.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/modccc-1.8.4.jar",
+      "sha256": "3df0928364c9cde51c8c590daa2f9e4235ffd42e1d43cee0c84057ec3c82c5e9",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/91f2a06096dfdad5-modccc-1.8.4.jar"
+    },
+    {
+      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/0ae8b9c66a37664a-modernfix-fabric-5.25.1-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/modmenu-11.0.5.jar",
+      "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/96f1659d0572491a-modmenu-11.0.5.jar"
+    },
+    {
+      "path": "mods/MossyLib-1.6.0+1.21.1+fabric.jar",
+      "sha256": "1729b131d07b43be2bb9ecb50b5d42eac624bd28737656c461a986b0f7c18fe9",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/e7f4598bbfd1f954-MossyLib-1.6.0-1.21.1-fabric.jar"
+    },
+    {
+      "path": "mods/music_control-1.8.3+1.21.jar",
+      "sha256": "ff6065321267b6962980b764045cba3145fdc6f4a6ceee83f88d2d1c2a033f92",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/3850ab9b5775039a-music_control-1.8.3-1.21.jar"
+    },
+    {
+      "path": "mods/noisium-fabric-2.7.0+mc1.21-1.21.1.jar",
+      "sha256": "d7e471aae3fc221f3fc31104b996b2b6f2dd592a5a9c79da4a8ef310efbea315",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/62a13f8eb32319e0-noisium-fabric-2.7.0-mc1.21-1.21.1.jar"
+    },
+    {
+      "path": "mods/notenoughanimations-fabric-1.12.7-mc1.21.1.jar",
+      "sha256": "bb80a203642110f110188cca5de0700a04c9004238b58594f3b43394283180c5",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/51274525f17d5232-notenoughanimations-fabric-1.12.7-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/open-parties-and-claims-fabric-1.21.1-0.33.0.jar",
+      "sha256": "3035a8d59e537db9beb7ca2f3a3d0e4e43e4561e01e40d59ae694334b9ad6d42",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/53cb7e7aad6d90d2-open-parties-and-claims-fabric-1.21.1-0.33.0.jar"
+    },
+    {
+      "path": "mods/optigui-2.3.0-beta.9+1.21.jar",
+      "sha256": "5ba9a9349b038a3219e0b1fad48571e5f690633ed0e7c4c308b42317d7fef11f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/7538d88f8cadad87-optigui-2.3.0-beta.9-1.21.jar"
+    },
+    {
+      "path": "mods/os-cobblemon-library-fabric-1.5.2.jar",
+      "sha256": "1cf0b5f2fdd8661f0d8532641727b1f7d89bd5e379d7f6fe78152ac70217d1a3",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/9c04701674a61943-os-cobblemon-library-fabric-1.5.2.jar"
+    },
+    {
+      "path": "mods/owo-lib-0.12.15.4+1.21.jar",
+      "sha256": "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/c7a92696bc8a57ad-owo-lib-0.12.15.4-1.21.jar"
+    },
+    {
+      "path": "mods/particle_core-0.3.3+1.21.jar",
+      "sha256": "e7cfef3eb16d5b73c00915a5f2b820d66555c23d13e0636125d7b07384a443e4",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/883958520ccbf3ec-particle_core-0.3.3-1.21.jar"
+    },
+    {
+      "path": "mods/particlerain-4.0.3-1.21.1-fabric.jar",
+      "sha256": "e4fdb1a0cd3d408d860c6e3b6aba1bc066f42f66d78ec32dbb492e66839e5e8c",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/745e666a465557c2-particlerain-4.0.3-1.21.1-fabric.jar"
+    },
+    {
+      "path": "mods/Paxi-1.21.1-Fabric-5.1.3.jar",
+      "sha256": "3bbdbec0b918e4bee859a13b5408382ee3dc1a4f3046b81c14cd52560df699ee",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/4b557bd28c6c5e63-Paxi-1.21.1-Fabric-5.1.3.jar"
+    },
+    {
+      "path": "mods/pikachuarmor-1.0.0.jar",
+      "sha256": "516dc77a015ce0ddc5f3e7f3b9b49c7f0c6a670b9ff3fb75890f76a91edfd77a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/46f54c9ad1953b59-pikachuarmor-1.0.0.jar"
+    },
+    {
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ec25baee9f3ca9b2-placeholder-api-2.4.2-1.21.jar"
+    },
+    {
+      "path": "mods/Platform-fabric-1.21.1-1.4.2.jar",
+      "sha256": "77dbfbdb7cbb661f5187f7941f4ffc9657daf8676e252996b7980650aaf5100a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/20b25bce17215240-Platform-fabric-1.21.1-1.4.2.jar"
+    },
+    {
+      "path": "mods/pokeblocks-1.5.0-1.21.1.jar",
+      "sha256": "0cd1ce19b16efe7477cfd4501d1ee3e7c575af113e72ac2ed0f540740eb6a43c",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ef967c21bcf3b0ab-pokeblocks-1.5.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/pokelatam-carteles-0.1.0.jar",
+      "sha256": "63bf401cf6b62dbc67bcecc01d26fe0876f518da1eae74b79388a31d8b809f7f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/cdd7ee76c1e2062d-pokelatam-carteles-0.1.0.jar"
+    },
+    {
+      "path": "mods/pokelatam-cobbledollars-es-1.0.0.jar",
+      "sha256": "defac440d1554b33df3dcf62194ce8ade8465484381c2175c86cd102995b0d63",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/f0770dbe40fcd966-pokelatam-cobbledollars-es-1.0.0.jar"
+    },
+    {
+      "path": "mods/pokelatam-companions-0.1.0-alpha.3.jar",
+      "sha256": "d2d0c67414bede47577d29dbd2f5740e14b28dbe539e6f38bb234eb09a835ac1",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/8e8a4fb7e2d5c7e2-pokelatam-companions-0.1.0-alpha.3.jar"
+    },
+    {
+      "path": "mods/pokelatam-death-0.1.0.jar",
+      "sha256": "edbb689bec288da2f8da75a4bed9a0d7fd833ed41ca13b502caebde93e693dff",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/b29707bc11ceda50-pokelatam-death-0.1.0.jar"
+    },
+    {
+      "path": "mods/pokelatam-gimnasios-0.1.67.jar",
+      "sha256": "848e32958231ca012700171850c3c0d9379a042f1cce10a8f3744c8f0d7fd337",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/acc37802db8d348f-pokelatam-gimnasios-0.1.67.jar"
+    },
+    {
+      "path": "mods/pokelatam-hub-0.6.0-beta.jar",
+      "sha256": "d0e1e75def19d45626a7c7b0494ec2128b26a04f1ecc731847237974b89b1419",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/8749ef4706875178-pokelatam-hub-0.6.0-beta.jar"
+    },
+    {
+      "path": "mods/pokelatam-interface-0.4.4.jar",
+      "sha256": "a5c1c0004d5c802257db0cdba4431c9d6e4591fecdcae22f8f49602d355a42fd",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a696ad9742d7a029-pokelatam-interface-0.4.4.jar"
+    },
+    {
+      "path": "mods/pokelatam-npcs-0.1.0-alpha.17+cb184.jar",
+      "sha256": "a1b4e97649ea7520030e9022efb4433714c061f2713f32996193479330d83ba5",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/95ed90d39bcb4920-pokelatam-npcs-0.1.0-alpha.17-cb184.jar"
+    },
+    {
+      "path": "mods/pokelatam-rank-armor-client-0.3.11.jar",
+      "sha256": "9528db81d82470298a974576217935447106051c41ee6cf47b7014ccf6c9ca9a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/c251f802d3388990-pokelatam-rank-armor-client-0.3.11.jar"
+    },
+    {
+      "path": "mods/polytone-1.21-5.3.8-fabric.jar",
+      "sha256": "4ea58d550d34359a328a5e2d0547e70eddc17862e9ed0dec7cbf528a9c9470d4",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/235a10fd4d7da401-polytone-1.21-5.3.8-fabric.jar"
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+      "sha256": "0108e0df22f395bed4053b20d05663f98ea89db760c0cf0b7fb2d0edecb5af49",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/558f950d7662173e-PresenceFootsteps-1.11.2-1.21.jar"
+    },
+    {
+      "path": "mods/punchy-3.2a-fabric-1.21.1.jar",
+      "sha256": "4e304c1fe06beb83c993c3803f013184fcfdb4f26ff865792864371bccd41d64",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/3283d392db7a6479-punchy-3.2a-fabric-1.21.1.jar"
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/8c8f05e05499760d-puzzleslib-v21.1.66-mc1.21.1-fabric.jar"
+    },
+    {
+      "path": "mods/RecallBeams-0.1.0-onecolor.jar",
+      "sha256": "d740bb374da68567e9863a12c9474dd44c2389c78dae8e7f40a32bcf4be06a7f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a5b65d1a3d4d6480-RecallBeams-0.1.0-onecolor.jar"
+    },
+    {
+      "path": "mods/Ripple-1.2.1-1.21x.jar",
+      "sha256": "2fd6f0769188644f5e7e16875e4b31925550d0aeba292071727e2a35ba4dc084",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/3663d1ea20b729f2-Ripple-1.2.1-1.21x.jar"
+    },
+    {
+      "path": "mods/smoothskies-2.10.4+1.20.4-fabric.jar",
+      "sha256": "2564c741ebfd152e79510435f78ff0bca75a166ef1ce4aa708486eca3328384f",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/2d32a51b377012d1-smoothskies-2.10.4-1.20.4-fabric.jar"
+    },
+    {
+      "path": "mods/smoothswapping-0.9.3.2-1.21.1-fabric.jar",
+      "sha256": "176409f09b8efbd22fe6e4ccaf4e623134c8b34aef9a0c780cc52f79247be3c6",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/0beb15731a269e45-smoothswapping-0.9.3.2-1.21.1-fabric.jar"
+    },
+    {
+      "path": "mods/sodium-extra-fabric-0.9.3+mc1.21.1.jar",
+      "sha256": "c99dfbfe2fe310aa43b322f784e3d314f574f85ba1c87dc932dbfa68f349bac1",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/6a11dca34ad5f1b8-sodium-extra-fabric-0.9.3-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ed85cc5aa5e6cf3a-sodium-fabric-0.8.13-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/StreamsReflowing-1.21.1-fabric-2.17.1.jar",
+      "sha256": "20b1103d695e87d6fe7936713d57372ffabe4e04ea537f7c157643163e8ef9e5",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/3928b978a87231a6-StreamsReflowing-1.21.1-fabric-2.17.1.jar"
+    },
+    {
+      "path": "mods/SubtleEffects-fabric-1.21.1-1.15.1.jar",
+      "sha256": "cb29fcbb75dc30c5ca62ec89fc02a75d3ab6cfd0b7c200a76d1eb824310e0332",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/5186ffbc2f047682-SubtleEffects-fabric-1.21.1-1.15.1.jar"
+    },
+    {
+      "path": "mods/sway-2.4.5-fabric+1.21.1.jar",
+      "sha256": "1dc019fcabc0071449080a82e0f0eb19b0cea88b20d916dd876347a5fed06978",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/76baa6208641a284-sway-2.4.5-fabric-1.21.1.jar"
+    },
+    {
+      "path": "mods/swinginglanterns-fabric-1.21-1.21.1-2.1.0.jar",
+      "sha256": "f4489c526cdc6910428367cffd14fe8f8ef418a7ec2c74d15c2a0f8b860df82c",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/f40f2bc294e0b719-swinginglanterns-fabric-1.21-1.21.1-2.1.0.jar"
+    },
+    {
+      "path": "mods/talking-heads-1.1.4+1.21.1+fabric.jar",
+      "sha256": "410bd9103a2c525edbf5d4dd98c0617113d7444f966ca72a2890b3995be70961",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/2f794bdffe09a0a2-talking-heads-1.1.4-1.21.1-fabric.jar"
+    },
+    {
+      "path": "mods/thirdpersonnametags-1.0.0+mc1.21.1.jar",
+      "sha256": "767cabdd4318d2510680c40bb7f8204dab6d50f29d99fd21dfb37beb63e7f388",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/b0fdfb52e134e95d-thirdpersonnametags-1.0.0-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/TooManyPlayers-1.21-1.1.5.jar",
+      "sha256": "4788c1dee9c02f4e789bc580fee03fdff901712a7708dec22dd1bcec940bf23a",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/55b558a145049b50-TooManyPlayers-1.21-1.1.5.jar"
+    },
+    {
+      "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+      "sha256": "972a01592f670aa57f2dc2e3587a656b798106037468c61e4bfb49eba7d6ae36",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/ece4a5103be51906-voicechat-fabric-1.21.1-2.6.22.jar"
+    },
+    {
+      "path": "mods/wakes-0.4.1+1.21.1.jar",
+      "sha256": "2ba269063a5655eb8b32909c0ea6d486f61afcae202aa236fe3a6fefc57d43f9",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/aa6bdd04625b11be-wakes-0.4.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "sha256": "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/e50007f00afd0887-xaerominimap-fabric-1.21.1-26.6.0.jar"
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "sha256": "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/a1d657e6afbbd0d9-xaeroworldmap-fabric-1.21.1-1.47.0.jar"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/9fc2bb6303450ba9-yet_another_config_lib_v3-3.8.2-1.21.1-fabric.jar"
+    },
+    {
+      "path": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "sha256": "cd935a9ba45a51bba370fdf77f83db7450cdc533664a4f3d24f2c56f7460f5f3",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/fcc8d95ff5013455-YungsApi-1.21.1-Fabric-5.1.9.jar"
+    },
+    {
+      "path": "mods/zamega-fabric-1.8.2+1.8.2.jar",
+      "sha256": "816bdfad0324472535202f257b0aca9171432178766860ca5842904e817e65d4",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/af6cb654a936b093-zamega-fabric-1.8.2-1.8.2.jar"
+    }
+  ],
   "retire": [],
-  "version": ""
+  "published": true
 }
