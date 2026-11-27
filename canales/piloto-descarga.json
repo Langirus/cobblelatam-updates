@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "sha256": "69a366ea05cd397f75e3686a82a4ee83b76accc32ea9aceb4803ad5162549b8b",
+      "path": "resourcepacks/cobblelatam-prueba-descarga.zip",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/prueba-descarga-1/cobblelatam-prueba-descarga.zip"
+    }
+  ],
+  "retire": [],
+  "schema": 1,
+  "version": "prueba-descarga-1"
+}
