@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "compatibilityVersion": "1.0.1",
   "files": [
     {
@@ -464,9 +464,9 @@
       "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.1/8749ef4706875178-pokelatam-hub-0.6.0-beta.jar"
     },
     {
-      "path": "mods/pokelatam-interface-0.4.7.jar",
-      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.2/dbb0b8f23b8bcc41-pokelatam-interface-0.4.7.jar",
-      "sha256": "590147181096a0fcdb6e85e13a8e704111e163bec5ba2877e48d0788353c2813"
+      "path": "mods/pokelatam-interface-0.4.8.jar",
+      "url": "https://github.com/Langirus/cobblelatam-updates/releases/download/pack-1.0.3/c15b0b3e21f64e28-pokelatam-interface-0.4.8.jar",
+      "sha256": "d3719c6279b04768c89811b6faa2ccaec6235c5ac5961b1cd9af0ed4c00a53e9"
     },
     {
       "path": "mods/pokelatam-npcs-0.1.0-alpha.17+cb184.jar",
@@ -600,7 +600,8 @@
     }
   ],
   "retire": [
-    "mods/pokelatam-interface-0.4.4.jar"
+    "mods/pokelatam-interface-0.4.4.jar",
+    "mods/pokelatam-interface-0.4.7.jar"
   ],
   "published": true
 }
